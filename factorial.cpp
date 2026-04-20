@@ -2,20 +2,17 @@
 using namespace std;
 
 int main() {
-    int n;
+    int num;
     long long factorial = 1;
-
     cout << "Enter a number: ";
-    cin >> n;
-
-    if (n < 0) {
+    cin >> num;
+    if (num < 0) {
         cout << "Factorial is not defined for negative numbers.";
     } else {
-        for (int i = 1; i <= n; i++) {
+        for (int i = 1; i <= num; i++) {
             factorial *= i;
         }
-        cout << "Factorial of " << n << " is " << factorial;
+        cout << "Factorial of " << num << " is " << factorial;
     }
-
     return 0;
 }
